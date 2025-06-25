@@ -11,3 +11,26 @@ venv/
 ENV/ 
 env.bak/ 
 venv.bak/ 
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+.Python
+venv/
+.python-version
+
+# Pipenv
+Pipfile.lock
+
+# Vercel
+.vercel/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db

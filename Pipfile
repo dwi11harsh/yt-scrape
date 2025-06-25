@@ -1,0 +1,18 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+certifi = "==2025.6.15"
+charset-normalizer = "==3.4.2"
+defusedxml = "==0.7.1"
+idna = "==3.10"
+requests = "==2.32.4"
+urllib3 = "==2.5.0"
+youtube-transcript-api = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
