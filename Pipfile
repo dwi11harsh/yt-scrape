@@ -11,6 +11,7 @@ idna = "==3.10"
 requests = "==2.32.4"
 urllib3 = "==2.5.0"
 youtube-transcript-api = "*"
+google-api-python-client = "*"
 
 [dev-packages]
 
